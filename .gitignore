@@ -1,0 +1,16 @@
+# Secrets – never commit real credentials
+.env
+
+# Runtime data created by Docker volumes (if bind-mounted for dev)
+data/
+logs/
+
+# Generated / IDE artefacts
+*.swp
+*.swo
+.idea/
+.vscode/
+*.iml
+
+# macOS
+.DS_Store
